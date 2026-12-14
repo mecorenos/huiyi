@@ -1,0 +1,26 @@
+{
+  "tag_name": "v0.7.0",
+  "html_url": "https://github.com/LingyiChen-AI/huiyi/releases/tag/v0.7.0",
+  "draft": false,
+  "prerelease": false,
+  "body": "## 三端统一日间 / 夜间主题与桌面端 80%–200% 整体界面缩放 🎨🔍\n\n- 🎨 **Windows / macOS / Android 三端支持「跟随系统 / 日间 / 夜间」主题实时切换。** 可在「设置 › 通用 › 界面主题」（Android 在「设置 › 界面主题」）或桌面端主界面左下角月亮/太阳快捷按钮一键切换，无需重启即刻生效；Windows 自动联动系统深色标题栏，实时面板与悬浮字幕保持深色悬浮风格。\n- 🪟 **全量排查并统一所有弹窗与子窗口的明暗外观。** 修复浅色主题下点击「给发言人起名」弹窗、发言人右键菜单及「会议便签」仍弹出深色窗口的问题（会议便签默认跟随全局主题并随切换实时联动，同时保留便签内单窗口临时切换）；待办中心、词库、AI 追问、纪要模板、导入向导、系统托盘菜单与全部对话框均统一适配深浅双主题。\n- 🔍 **桌面端新增 80%–200% 整体界面缩放（回应 #59）。** 在「设置 › 通用 › 界面缩放」可按 5% 步进整体缩放会议记录、设置、待办中心等桌面窗口（附「重置为 100%」），高分屏下更易阅读，并自动防止窗口超出屏幕工作区；同时修复了设置页意外出现横向滚动条的问题。\n- 🔤 **会议记录与实时面板阅读文字大小独立设置。** 会议记录右上角 `Aa` 与实时面板透明度菜单内的文字大小完全拆分为独立项，互不干扰，也可在「设置 › 字幕」中分别调整。\n\n## 下载\n\n- **HuiYi-Setup.exe**：Windows 安装包，可以选安装位置，之后会自动更新\n- **HuiYi.App-win-Portable.zip**：Windows 免安装版，解压即用，也会自动更新\n- **HuiYi-mac-arm64.dmg**：Mac 版（Apple 芯片，macOS 14.2+），之后会自动更新\n- **HuiYi-mac-x64.dmg**：Mac 版（Intel 芯片，macOS 14.2+），之后会自动更新\n- **HuiYi-Android-arm64.apk**：安卓手机安装包（Android 8.0+，主流 arm64 机型）\n- **HuiYi-Android-x64.apk**：安卓 x86_64 模拟器 / 设备安装包\n\n---\n\n## 完整改动\n\n<details>\n<summary>查看全部提交</summary>\n\n* chore: 发布 0.7.0 ([51a22fb](https://github.com/LingyiChen-AI/huiyi/commit/51a22fbf2b379f2b198ca129f9aab02869cdd7d0))\n* feat: 为安卓端新增跟随系统与日夜间主题切换 ([280170f](https://github.com/LingyiChen-AI/huiyi/commit/280170f3e742d7b8e89179792f2f26b614d12072))\n* feat: 为桌面端新增明暗主题实时切换、整体界面缩放并统一弹窗外观 ([0a2dbc7](https://github.com/LingyiChen-AI/huiyi/commit/0a2dbc797227383c20088107e108a42640850e2c))\n* feat: 新增主题模式、独立实时面板字号与界面缩放配置 ([8257a00](https://github.com/LingyiChen-AI/huiyi/commit/8257a002ec08e40b5c097f77993c1b05c74d7aea))\n\n</details>\n\n完整对比：https://github.com/LingyiChen-AI/huiyi/compare/v0.6.28...v0.7.0\r\n",
+  "mirrors": [
+    "https://hk.gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://ghfast.top/"
+  ],
+  "assets": [
+    {
+      "name": "HuiYi-Android-arm64.apk",
+      "browser_download_url": "https://github.com/LingyiChen-AI/huiyi/releases/download/v0.7.0/HuiYi-Android-arm64.apk",
+      "size": 27223959,
+      "sha256": "85f4f45b1ead7214f91ae2cbbcbc792b92ae4568863b5e7233d5a02e3cb9063b"
+    },
+    {
+      "name": "HuiYi-Android-x64.apk",
+      "browser_download_url": "https://github.com/LingyiChen-AI/huiyi/releases/download/v0.7.0/HuiYi-Android-x64.apk",
+      "size": 28759704,
+      "sha256": "ee1bea22ea320c76d1494b421ddbf29c417bdec021aa3ebc0b459e4aed33e641"
+    }
+  ]
+}
